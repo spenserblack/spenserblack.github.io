@@ -82,17 +82,18 @@ Spoiler alert: >!the good guys win!<.`;
       class="primary"
       title="Copy markup to clipboard"
       onclick={onCopyClick}
-      >Cop{#if copied}ied{:else}y{/if}</button
     >
+      Cop{#if copied}ied{:else}y{/if}
+    </button>
     <output id="output-markup" for="steamdown-source radio-markup">
       <pre id="output-markup-content">{#each markup.split("\n") as line}<code
             >{line}</code
           >{"\n"}{/each}</pre>
     </output>
   {:else}
-    <output id="output-preview" for="steamdown-source radio-preview"
-      >{@html html}</output
-    >
+    <output id="output-preview" for="steamdown-source radio-preview">
+      {@html html}
+    </output>
   {/if}
 </div>
 

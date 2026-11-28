@@ -46,10 +46,11 @@
   {#if name}
     Your nickname is
     <output for="nickname-generate">
-      <strong id="nickname"
-        >{#if prefix != null}<u>{prefix}</u>{" "}{/if}<u>{name}</u
-        >{#if suffix != null}{" "}<u>{suffix}</u>{/if}</strong
-      >
+      <strong id="nickname">
+        {#if prefix != null}<u>{prefix}</u>{" "}{/if}<u>
+          {name}
+        </u>{#if suffix != null}{" "}<u>{suffix}</u>{/if}
+      </strong>
     </output>
   {/if}
 </p>

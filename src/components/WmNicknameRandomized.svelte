@@ -62,7 +62,7 @@
     Click the button below to generate your nickname. Feel free to keep clicking
     until you get one you like.
   </p>
-  <button type="submit" id="nickname-generate" class="primary"
-    >(Re)generate</button
-  >
+  <button type="submit" id="nickname-generate" class="primary">
+    (Re)generate
+  </button>
 </form>
