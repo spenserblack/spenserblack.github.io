@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@astrojs/svelte": "^9.1.6",
-    "@steamdown/core": "^1.0.0",
+    "@steamdown/core": "^1.0.1",
     "@steamdown/html": "^1.0.0",
     "astro": "^7.4.13",
     "rand-seed": "^3.1.0",
