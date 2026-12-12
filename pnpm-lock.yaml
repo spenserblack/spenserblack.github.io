@@ -12,11 +12,11 @@ importers:
         specifier: ^9.1.6
         version: 9.1.6(astro@7.4.13(esbuild@0.28.2)(sass@1.108.2)(yaml@2.9.1))(esbuild@0.28.2)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3)(yaml@2.9.1)
       '@steamdown/core':
-        specifier: ^1.0.0
-        version: 1.0.0
+        specifier: ^1.0.1
+        version: 1.0.1
       '@steamdown/html':
         specifier: ^1.0.0
-        version: 1.0.0(@steamdown/core@1.0.0)
+        version: 1.0.0(@steamdown/core@1.0.1)
       astro:
         specifier: ^7.4.13
         version: 7.4.13(esbuild@0.28.2)(sass@1.108.2)(yaml@2.9.1)
@@ -1251,8 +1251,8 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@steamdown/core@1.0.0':
-    resolution: {integrity: sha512-ei3TP8h4/+eyTCtEHrplHkxjFSJ6IXBpG0zyQ3JYBYVa8wxsgl0Sml0geV6djpqL9AJUdIur2rcU1IWzSTpIyg==}
+  '@steamdown/core@1.0.1':
+    resolution: {integrity: sha512-9I/Jpcs+ZLuaxAJto3NwTIy/j5xsWEDeJvj/uKtbg3RX26CTkSxRSuphDrBDprnhBpEn66LFBpQOxZmU/H3kng==}
 
   '@steamdown/html@1.0.0':
     resolution: {integrity: sha512-ROj8tQhytyFURpRD4lppRREqbK+OQ/XwalUtGw7Apbp1AxQ4HzjKmLP1JjO+P1w1LnGmhm/x6f0W0zHIymp/ew==}
@@ -3209,13 +3209,13 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@steamdown/core@1.0.0':
+  '@steamdown/core@1.0.1':
     dependencies:
       escape-string-regexp: 5.0.0
 
-  '@steamdown/html@1.0.0(@steamdown/core@1.0.0)':
+  '@steamdown/html@1.0.0(@steamdown/core@1.0.1)':
     dependencies:
-      '@steamdown/core': 1.0.0
+      '@steamdown/core': 1.0.1
       escape-goat: 4.0.0
 
   '@streetsidesoftware/auto-resolve-map@1.0.0': {}
