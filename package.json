@@ -20,10 +20,10 @@
     "@astrojs/svelte": "^9.1.7",
     "@steamdown/core": "^1.0.1",
     "@steamdown/html": "^1.0.0",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "rand-seed": "^3.1.0",
     "sass": "^1.109.0",
-    "svelte": "^5.61.1",
+    "svelte": "^5.63.0",
     "typescript": "^6.0.3",
     "uuid": "^14.0.3"
   },
